@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">fragment Learn</string>
+
+    <!-- Заголовки вкладок: используются и в BottomNavigationView, и как android:label в nav_graph.xml -->
+    <string name="title_home">Главная</string>
+    <string name="title_favorites">Избранное</string>
+    <string name="title_profile">Профиль</string>
+    <string name="title_settings">Настройки</string>
+
+    <!-- Главная -->
+    <string name="home_greeting_empty">Введите имя и нажмите кнопку</string>
+    <string name="home_greeting">Привет, %1$s!</string>
+    <string name="home_name_hint">Введите имя</string>
+    <string name="home_greet_button">Поздороваться</string>
+
+    <!-- Профиль -->
+    <string name="profile_name">Иван Иванов</string>
+    <string name="profile_likes_count">Лайков: %1$d</string>
+    <string name="profile_like_button">Лайк</string>
+    <string name="profile_hint">Счётчик хранится в ViewModel и переживает поворот экрана</string>
+
+    <!-- Настройки -->
+    <string name="settings_notifications_switch">Уведомления</string>
+    <string name="settings_hint">Значение сохраняется в SharedPreferences и переживает перезапуск приложения</string>
+</resources>
